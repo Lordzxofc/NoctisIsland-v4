@@ -238,10 +238,7 @@ class MainActivity : AppCompatActivity() {
 
         addSectionTitle("Gestos ativos (sem sensores)")
         val gCard = makeCard()
-        gCard.addView(makeHint("Toque simples: expandir/recolher (ou apagar lanterna).
-Segurar a pílula: ação rápida abaixo.
-Deslizar na pílula: trocar evento ou pular faixa.
-Toque na bolha satélite: inverter foco."))
+        gCard.addView(makeHint("Toque simples: expandir/recolher (ou apagar lanterna).\nSegurar a pílula: ação rápida abaixo.\nDeslizar na pílula: trocar evento ou pular faixa.\nToque na bolha satélite: inverter foco."))
         gCard.addView(spaceH(dp(10)))
         gCard.addView(makePickerRow("Segurar a pílula", IslandPrefs.longPressAction.label) {
             val options = QuickActionType.values()
