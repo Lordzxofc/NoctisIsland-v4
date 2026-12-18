@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NoctisIsland" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="android:windowBackground">@color/black_amoled</item>
+        <item name="android:statusBarColor">@color/black_amoled</item>
+        <item name="android:navigationBarColor">@color/black_amoled</item>
+        <item name="colorPrimary">@color/white_pure</item>
+        <item name="colorOnPrimary">@color/black_amoled</item>
+        <item name="colorSecondary">@color/white_pure</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/white_pure</item>
+        <item name="android:colorAccent">@color/white_pure</item>
+        <item name="android:textColorPrimary">@color/white_pure</item>
+        <item name="android:textColorSecondary">@color/gray_text</item>
+    </style>
+</resources>

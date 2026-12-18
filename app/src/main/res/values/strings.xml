@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Noctis Island</string>
+    <string name="accessibility_service_label">Noctis Island (Sobreposição)</string>
+    <string name="accessibility_service_desc">Exibe a ilha dinâmica AMOLED no topo da tela, oculta automaticamente em tela cheia e executa ações como print e bloqueio de tela. Não lê texto da tela nem usa internet.</string>
+    <string name="notification_listener_label">Noctis Island (Mídia e Alertas)</string>
+</resources>

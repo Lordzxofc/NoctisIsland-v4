@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black_amoled">#000000</color>
+    <color name="surface">#101010</color>
+    <color name="surface_border">#242424</color>
+    <color name="white_pure">#FFFFFF</color>
+    <color name="gray_text">#9E9E9E</color>
+    <color name="gray_dim">#4A4A4A</color>
+</resources>
